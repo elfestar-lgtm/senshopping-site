@@ -1,0 +1,1 @@
+export default async function handler(req, res) { res.status(501).json({ ok: false, message: 'Paiement init non implémenté (Wave/OM à connecter)' }); }

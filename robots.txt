@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://senshopping.sn/sitemap.xml
